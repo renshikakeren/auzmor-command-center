@@ -17,10 +17,10 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
       setCollapsed(s === "true");
     };
     window.addEventListener("storage", obs);
-    window.addEventListener("renzy:sidebar", obs);
+    window.addEventListener("auzmor:sidebar", obs);
     return () => {
       window.removeEventListener("storage", obs);
-      window.removeEventListener("renzy:sidebar", obs);
+      window.removeEventListener("auzmor:sidebar", obs);
     };
   }, []);
 

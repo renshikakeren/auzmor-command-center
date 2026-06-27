@@ -1,4 +1,4 @@
-# Renzy Ops — Project Operations Command Center
+# Auzmor Command Center — Project Operations
 
 A premium AI-powered operations command center for project visibility, delivery tracking, blocker management, and executive reporting. Built to replace operational tracking sheets.
 

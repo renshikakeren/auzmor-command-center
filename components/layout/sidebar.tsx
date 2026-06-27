@@ -75,7 +75,7 @@ export function Sidebar() {
     setCollapsed((v) => {
       const next = !v;
       localStorage.setItem("sidebar:collapsed", String(next));
-      window.dispatchEvent(new Event("renzy:sidebar"));
+      window.dispatchEvent(new Event("auzmor:sidebar"));
       return next;
     });
   };

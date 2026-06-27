@@ -10,7 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 
 export default function LoginPage() {
-  const [email, setEmail] = React.useState("renshika@renzy.dev");
+  const [email, setEmail] = React.useState("admin@auzmor-demo.com");
   const [password, setPassword] = React.useState("••••••••••");
   const [loading, setLoading] = React.useState(false);
   const router = useRouter();

@@ -1,4 +1,4 @@
--- Renzy Ops — initial schema
+-- Auzmor Command Center — initial schema
 -- Run this in the Supabase SQL editor of your project.
 
 create extension if not exists "pgcrypto";

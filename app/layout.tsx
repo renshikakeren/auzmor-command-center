@@ -18,7 +18,7 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Auzmor — Project Operations Command Center",
+  title: "Auzmor Command Center — Project Operations",
   description:
     "AI-powered operational intelligence for project delivery, blockers, and executive visibility.",
 };

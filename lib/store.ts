@@ -58,7 +58,7 @@ export interface StoreState {
   viewRole: ViewRole;
 }
 
-const STORAGE_KEY = "renzy-ops-store-v1";
+const STORAGE_KEY = "auzmor-command-center-store-v1";
 
 function freshSeed(): StoreState {
   return {
